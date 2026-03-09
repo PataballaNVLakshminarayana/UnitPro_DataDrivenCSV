@@ -41,7 +41,7 @@ namespace UnitPro_DataDrivenCSV
                 {
                     
                     yield return new object[]
-                        { q
+                        { 
                            records[0].Trim(),
                            records[1].Trim()
                         };
